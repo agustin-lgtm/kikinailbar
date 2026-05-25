@@ -1,0 +1,527 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kiki Nail Bar · Nail bar boutique · Roma · Polanco · Condesa · Reforma</title>
+<meta name="description" content="Kiki Nail Bar · 10 años de excelencia en manicure, pedicure, lash lift y brow lamination. Cuatro sucursales en CDMX. Agenda online.">
+<meta property="og:title" content="Kiki Nail Bar · Tu ritual semanal, hecho arte">
+<meta property="og:description" content="Manicure, pedicure, lash lift y brows en 4 estudios boutique. CDMX desde 2016.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&family=Italianno&display=swap" rel="stylesheet">
+<style>
+:root{
+  --nude:#f1dfd7;
+  --nude-deep:#d4a89b;
+  --nude-soft:#f7e8e2;
+  --blush:#e8c4bc;
+  --cream:#f9f0e7;
+  --paper:#fdf8f2;
+  --champagne:#c8a378;
+  --champagne-soft:#e3c9a6;
+  --champagne-deep:#8a6a3f;
+  --ink:#1a1310;
+  --ink-soft:#3d2f29;
+  --ink-mute:#7d6b62;
+  --line:rgba(26,19,16,.10);
+  --line-strong:rgba(26,19,16,.22);
+  --shadow-sm:0 6px 18px rgba(26,19,16,.08);
+  --shadow-md:0 22px 50px -12px rgba(26,19,16,.18);
+  --shadow-lg:0 40px 90px -22px rgba(26,19,16,.32);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none;transition:color .2s}
+img{display:block;max-width:100%}
+.container{max-width:1280px;margin:0 auto;padding:0 32px}
+.container-narrow{max-width:940px;margin:0 auto;padding:0 32px}
+.script{font-family:'Italianno',cursive}
+.eyebrow{font-family:'Inter';font-size:11px;font-weight:500;letter-spacing:.34em;text-transform:uppercase;color:var(--champagne-deep)}
+.divider-line{display:inline-block;width:28px;height:1px;background:currentColor;vertical-align:middle;margin:0 12px;opacity:.55}
+
+/* Topbar */
+.topbar{position:sticky;top:0;left:0;right:0;z-index:100;background:rgba(253,248,242,.88);backdrop-filter:saturate(180%) blur(16px);-webkit-backdrop-filter:saturate(180%) blur(16px);border-bottom:1px solid var(--line)}
+.topbar-inner{display:flex;align-items:center;justify-content:space-between;padding:18px 32px;max-width:1280px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:14px}
+.logo-mark{font-family:'Italianno',cursive;font-size:54px;line-height:.6;color:var(--ink);padding-top:6px;letter-spacing:-.04em}
+.logo-text{font-family:'Playfair Display';font-size:18px;letter-spacing:.04em;color:var(--ink);font-weight:500;line-height:1}
+.logo-text small{display:block;font-family:'Inter';font-size:9.5px;letter-spacing:.32em;color:var(--ink-mute);font-weight:500;margin-top:6px;text-transform:uppercase}
+nav.main{display:flex;gap:34px;align-items:center}
+nav.main a{font-size:13.5px;font-weight:500;color:var(--ink-soft);letter-spacing:.04em}
+nav.main a:hover{color:var(--champagne-deep)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:999px;font-weight:500;font-size:13px;letter-spacing:.08em;transition:.2s;cursor:pointer;text-transform:uppercase}
+.btn-primary{background:var(--ink);color:var(--cream);box-shadow:0 10px 24px rgba(26,19,16,.22)}
+.btn-primary:hover{background:var(--champagne-deep);transform:translateY(-1px)}
+.btn-gold{background:var(--champagne);color:#fff;box-shadow:0 10px 24px rgba(200,163,120,.35)}
+.btn-gold:hover{background:var(--champagne-deep);transform:translateY(-1px)}
+.btn-ghost{background:transparent;color:var(--ink);border:1px solid var(--line-strong)}
+.btn-ghost:hover{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+.btn-wa{background:#25d366;color:#fff;box-shadow:0 10px 24px rgba(37,211,102,.35)}
+.btn-wa:hover{background:#1eb858;transform:translateY(-1px)}
+
+/* Hero */
+.hero{padding:90px 0 90px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;top:-220px;right:-200px;width:680px;height:680px;background:radial-gradient(circle,rgba(232,196,188,.45) 0%,transparent 65%);pointer-events:none}
+.hero::after{content:"";position:absolute;bottom:-160px;left:-140px;width:480px;height:480px;background:radial-gradient(circle,rgba(200,163,120,.18) 0%,transparent 65%);pointer-events:none}
+.hero .container{position:relative;z-index:1}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:80px;align-items:center}
+.hero h1{font-family:'Playfair Display';font-weight:400;font-size:clamp(50px,6.4vw,90px);line-height:.98;letter-spacing:-.02em;color:var(--ink);margin:24px 0 26px}
+.hero h1 em{font-family:'Italianno',cursive;font-style:normal;color:var(--champagne-deep);font-weight:400;font-size:1.3em;line-height:.6;display:inline-block;vertical-align:baseline}
+.hero .sub{font-size:18.5px;color:var(--ink-soft);max-width:520px;line-height:1.75;margin-bottom:38px}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:50px}
+.hero-meta{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding-top:34px;border-top:1px solid var(--line)}
+.meta-num{font-family:'Playfair Display';font-style:italic;font-size:42px;font-weight:500;color:var(--champagne-deep);letter-spacing:-.02em;line-height:1}
+.meta-lbl{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-mute);margin-top:10px;font-weight:500;line-height:1.5}
+
+.hero-visual{position:relative;aspect-ratio:4/5;border-radius:300px 300px 28px 28px;overflow:hidden;background:linear-gradient(165deg,var(--nude-soft) 0%,var(--blush) 60%,var(--nude-deep) 100%);box-shadow:var(--shadow-lg)}
+.hero-visual::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 78% 22%,rgba(255,255,255,.4) 0%,transparent 55%),radial-gradient(circle at 25% 80%,rgba(200,163,120,.2) 0%,transparent 60%)}
+.hero-visual-content{position:absolute;inset:0;padding:50px 42px;display:flex;flex-direction:column;justify-content:space-between;color:var(--ink)}
+.hv-top{display:flex;justify-content:space-between;align-items:flex-start}
+.hv-badge{background:rgba(26,19,16,.85);backdrop-filter:blur(10px);padding:10px 18px;border-radius:999px;font-size:10.5px;letter-spacing:.28em;text-transform:uppercase;font-weight:500;color:var(--cream)}
+.hv-monogram{position:absolute;top:50%;left:50%;transform:translate(-50%,-55%);opacity:.16;pointer-events:none}
+.hv-monogram .mono{font-family:'Italianno',cursive;font-size:280px;color:var(--ink);line-height:.6;letter-spacing:-.04em}
+.hv-bottom h3{font-family:'Playfair Display';font-size:38px;font-weight:400;line-height:1.06;letter-spacing:-.012em;margin-bottom:14px;font-style:italic}
+.hv-bottom h3 em{font-family:'Italianno',cursive;font-style:normal;color:var(--champagne-deep);font-weight:400;font-size:1.15em}
+.hv-bottom p{font-size:14px;color:var(--ink-soft);line-height:1.7;max-width:340px}
+.hv-line{display:flex;align-items:center;gap:14px;margin-top:24px;padding-top:24px;border-top:1px solid rgba(26,19,16,.14);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink);font-weight:500}
+.hv-line .dot{width:6px;height:6px;border-radius:50%;background:var(--champagne-deep)}
+
+/* Manifesto */
+.manifesto{padding:130px 0;background:var(--ink);color:var(--cream);position:relative;overflow:hidden;text-align:center}
+.manifesto::before{content:"";position:absolute;top:50%;left:50%;width:1000px;height:1000px;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(200,163,120,.16) 0%,transparent 50%);pointer-events:none}
+.manifesto .container-narrow{position:relative;z-index:1}
+.manifesto .eyebrow{color:var(--champagne-soft)}
+.manifesto h2{font-family:'Playfair Display';font-weight:400;font-style:italic;font-size:clamp(36px,4.8vw,62px);line-height:1.16;letter-spacing:-.015em;margin:26px auto 30px;max-width:760px}
+.manifesto h2 em{font-family:'Italianno',cursive;font-style:normal;color:var(--champagne-soft);font-weight:400;font-size:1.2em;line-height:.6;display:inline-block;vertical-align:baseline}
+.manifesto p.lead{font-size:18px;line-height:1.75;color:rgba(249,240,231,.78);max-width:660px;margin:0 auto}
+.manifesto .signature{display:inline-flex;align-items:center;gap:14px;margin-top:40px;font-family:'Italianno',cursive;font-size:42px;letter-spacing:.02em;color:var(--champagne-soft);line-height:1}
+.manifesto .signature::before,.manifesto .signature::after{content:"";width:48px;height:1px;background:var(--champagne);opacity:.5}
+
+/* Section base */
+.section{padding:130px 0}
+.section-head{max-width:820px;margin-bottom:64px}
+.section-head h2{font-family:'Playfair Display';font-weight:400;font-size:clamp(38px,4.8vw,62px);line-height:1.04;letter-spacing:-.02em;margin:16px 0 22px;color:var(--ink)}
+.section-head h2 em{font-family:'Italianno',cursive;font-style:normal;color:var(--champagne-deep);font-weight:400;font-size:1.3em;line-height:.6;display:inline-block;vertical-align:baseline}
+.section-head p{font-size:17.5px;color:var(--ink-soft);max-width:640px;line-height:1.75}
+
+/* Servicios */
+.servicios{background:var(--cream)}
+.serv-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.serv-card{background:var(--paper);border-radius:22px;padding:34px 28px;border:1px solid var(--line);transition:.3s;display:flex;flex-direction:column}
+.serv-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-md);border-color:var(--blush)}
+.serv-card .icon{width:56px;height:56px;border-radius:50%;background:var(--nude-soft);display:grid;place-items:center;font-family:'Italianno',cursive;font-size:40px;color:var(--champagne-deep);line-height:.6;padding-top:8px;border:1px solid var(--blush);margin-bottom:22px}
+.serv-card h3{font-family:'Playfair Display';font-size:24px;font-weight:500;letter-spacing:-.012em;margin-bottom:8px;color:var(--ink);line-height:1.15}
+.serv-card .tag{font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--champagne-deep);font-weight:600;margin-bottom:14px;display:block}
+.serv-card p{font-size:14px;color:var(--ink-soft);line-height:1.7;margin-bottom:20px;flex:1}
+.serv-card .arrow{font-size:11.5px;font-weight:600;color:var(--champagne-deep);letter-spacing:.14em;text-transform:uppercase;margin-top:auto}
+.serv-card .arrow:hover{color:var(--ink)}
+
+/* Booking */
+.booking{background:linear-gradient(165deg,var(--nude-soft) 0%,var(--cream) 100%);padding:130px 0;position:relative;overflow:hidden}
+.booking::before{content:"";position:absolute;top:-180px;left:-100px;width:520px;height:520px;background:radial-gradient(circle,rgba(232,196,188,.4) 0%,transparent 60%)}
+.booking-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:80px;align-items:center;position:relative;z-index:1}
+.booking-content h2{font-family:'Playfair Display';font-weight:400;font-size:clamp(36px,4.6vw,60px);line-height:1.04;letter-spacing:-.018em;margin:14px 0 22px;color:var(--ink)}
+.booking-content h2 em{font-family:'Italianno',cursive;font-style:normal;color:var(--champagne-deep);font-weight:400;font-size:1.3em;line-height:.6;display:inline-block;vertical-align:baseline}
+.booking-content p{font-size:17px;color:var(--ink-soft);line-height:1.75;margin-bottom:30px;max-width:520px}
+.booking-features{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:34px}
+.booking-features span{font-size:12.5px;font-weight:500;letter-spacing:.06em;padding:8px 16px;border-radius:8px;background:rgba(255,255,255,.7);color:var(--ink);border:1px solid var(--blush)}
+.booking-ctas{display:flex;gap:12px;flex-wrap:wrap}
+.booking-visual{aspect-ratio:1/1.1;border-radius:24px;background:var(--ink);color:var(--cream);padding:48px;position:relative;overflow:hidden;box-shadow:var(--shadow-md)}
+.booking-visual::before{content:"";position:absolute;top:-100px;right:-100px;width:340px;height:340px;background:radial-gradient(circle,rgba(200,163,120,.25) 0%,transparent 60%)}
+.bv-label{font-size:10.5px;letter-spacing:.32em;text-transform:uppercase;font-weight:500;color:var(--champagne-soft);margin-bottom:16px}
+.bv-time{font-family:'Italianno',cursive;font-size:160px;line-height:.85;color:var(--champagne-soft);letter-spacing:-.03em}
+.bv-text{font-family:'Playfair Display';font-style:italic;font-size:24px;font-weight:400;line-height:1.3;max-width:320px;margin-top:30px}
+.bv-line{display:flex;justify-content:space-between;align-items:center;margin-top:36px;padding-top:28px;border-top:1px solid rgba(249,240,231,.18);font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--champagne-soft);font-weight:500}
+
+/* Sucursales */
+.sucursales{background:var(--paper)}
+.suc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.suc-card{background:var(--cream);border-radius:22px;padding:38px 32px;border:1px solid var(--line);transition:.3s;display:flex;flex-direction:column}
+.suc-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-md);border-color:var(--blush)}
+.suc-head{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:22px;gap:16px}
+.suc-num{font-family:'Italianno',cursive;font-size:64px;color:var(--champagne-deep);line-height:.6;letter-spacing:-.04em;padding-top:6px}
+.suc-card .pin{font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:var(--champagne-deep);font-weight:600;background:var(--nude-soft);padding:6px 12px;border-radius:999px;border:1px solid var(--blush)}
+.suc-card h3{font-family:'Playfair Display';font-size:32px;font-weight:500;letter-spacing:-.012em;color:var(--ink);margin-bottom:6px;line-height:1.1}
+.suc-card .label{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--ink-mute);font-weight:500;margin-bottom:18px;display:block}
+.suc-card .addr{font-size:14.5px;color:var(--ink-soft);line-height:1.7;flex-grow:1;padding-bottom:24px}
+.suc-card .actions{display:flex;gap:10px;margin-top:auto;padding-top:22px;border-top:1px solid var(--line)}
+.suc-card .actions a{flex:1;padding:11px;border-radius:10px;text-align:center;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;transition:.2s}
+.suc-card .actions a.primary{background:var(--champagne);color:#fff;border:1px solid var(--champagne)}
+.suc-card .actions a.primary:hover{background:var(--champagne-deep);border-color:var(--champagne-deep)}
+.suc-card .actions a.secondary{background:transparent;border:1px solid var(--line-strong);color:var(--ink)}
+.suc-card .actions a.secondary:hover{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+
+/* Promesa */
+.promesa{background:var(--ink);color:var(--cream);padding:130px 0;position:relative;overflow:hidden}
+.promesa::before{content:"";position:absolute;top:-100px;right:-100px;width:600px;height:600px;background:radial-gradient(circle,rgba(200,163,120,.18) 0%,transparent 60%)}
+.promesa .container{position:relative;z-index:1}
+.promesa .eyebrow{color:var(--champagne-soft)}
+.promesa h2{font-family:'Playfair Display';font-weight:400;font-size:clamp(36px,4.6vw,58px);line-height:1.06;letter-spacing:-.018em;margin:16px 0 60px;color:#fff;max-width:760px}
+.promesa h2 em{font-family:'Italianno',cursive;font-style:normal;color:var(--champagne-soft);font-weight:400;font-size:1.25em;line-height:.6;display:inline-block;vertical-align:baseline}
+.promesa-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.pro-item{padding:36px 30px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.10);border-radius:22px;backdrop-filter:blur(6px)}
+.pro-item .num{font-family:'Italianno',cursive;font-size:60px;color:var(--champagne-soft);line-height:.6;letter-spacing:-.04em;margin-bottom:16px;padding-top:8px}
+.pro-item h5{font-family:'Playfair Display';font-size:24px;font-weight:500;letter-spacing:-.008em;margin-bottom:10px;color:#fff}
+.pro-item p{font-size:14.5px;color:rgba(249,240,231,.7);line-height:1.7}
+
+/* CTA final */
+.agenda{background:linear-gradient(165deg,var(--blush) 0%,var(--nude) 50%,var(--cream) 100%);padding:130px 0;position:relative;overflow:hidden;text-align:center}
+.agenda::before{content:"";position:absolute;top:-200px;left:-180px;width:560px;height:560px;background:radial-gradient(circle,rgba(255,255,255,.55) 0%,transparent 60%)}
+.agenda .container{position:relative;z-index:1}
+.agenda h2{font-family:'Playfair Display';font-weight:400;font-style:italic;font-size:clamp(38px,4.6vw,60px);line-height:1.08;letter-spacing:-.015em;margin:24px auto 24px;max-width:760px;color:var(--ink)}
+.agenda h2 em{font-family:'Italianno',cursive;font-style:normal;color:var(--champagne-deep);font-weight:400;font-size:1.25em;line-height:.6;display:inline-block;vertical-align:baseline}
+.agenda p{font-size:17.5px;color:var(--ink-soft);line-height:1.75;max-width:580px;margin:0 auto 40px}
+.agenda-ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+
+/* Footer */
+footer{background:var(--ink);color:rgba(249,240,231,.7);padding:80px 0 36px}
+.foot-grid{display:grid;grid-template-columns:1.7fr 1fr 1fr 1fr;gap:48px;margin-bottom:54px}
+footer h5{color:var(--cream);font-family:'Playfair Display';font-size:20px;font-weight:500;margin-bottom:18px;letter-spacing:-.005em}
+footer ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+footer a{font-size:14px;color:rgba(249,240,231,.6)}
+footer a:hover{color:var(--champagne-soft)}
+.foot-logo .script{font-family:'Italianno',cursive;font-size:90px;line-height:.6;color:var(--cream);letter-spacing:-.04em;display:block;margin-bottom:14px;padding-top:6px}
+.foot-logo small{font-family:'Inter';font-size:11px;letter-spacing:.32em;font-weight:500;text-transform:uppercase;color:rgba(249,240,231,.5);display:block;margin-bottom:18px}
+.foot-bot{border-top:1px solid rgba(249,240,231,.12);padding-top:28px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:18px;font-size:13px;align-items:center}
+.foot-bot-right{color:rgba(249,240,231,.5);font-size:11.5px;letter-spacing:.2em;text-transform:uppercase}
+
+.wa-float{position:fixed;bottom:24px;right:24px;z-index:90;width:62px;height:62px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 14px 32px rgba(37,211,102,.45);animation:pulse-wa 2.4s infinite}
+@keyframes pulse-wa{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55),0 14px 32px rgba(37,211,102,.45)}70%{box-shadow:0 0 0 20px rgba(37,211,102,0),0 14px 32px rgba(37,211,102,.45)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0),0 14px 32px rgba(37,211,102,.45)}}
+.wa-float svg{width:30px;height:30px;fill:#fff}
+
+@media (max-width:1080px){
+  .serv-grid{grid-template-columns:repeat(2,1fr)}
+  .promesa-grid{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr 1fr;gap:36px}
+}
+@media (max-width:900px){
+  .container,.container-narrow{padding:0 22px}
+  nav.main{display:none}
+  .hero{padding:64px 0 60px}
+  .hero-grid{grid-template-columns:1fr;gap:56px}
+  .hero-meta{grid-template-columns:repeat(2,1fr);gap:18px}
+  .meta-num{font-size:32px}
+  .serv-grid,.suc-grid,.promesa-grid{grid-template-columns:1fr;gap:22px}
+  .booking-grid{grid-template-columns:1fr;gap:50px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .section{padding:88px 0}
+  .manifesto,.booking,.promesa,.agenda{padding:88px 0}
+  .hero-visual{border-radius:200px 200px 24px 24px}
+  .topbar-inner{padding:14px 22px}
+  .logo-mark{font-size:42px}
+}
+@media (max-width:520px){
+  .foot-grid{grid-template-columns:1fr}
+  .hero-meta{grid-template-columns:1fr;gap:14px}
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="#" class="logo">
+      <div class="logo-mark">Kiki</div>
+      <div class="logo-text">Nail Bar<small>CDMX · DESDE 2016</small></div>
+    </a>
+    <nav class="main">
+      <a href="#servicios">Servicios</a>
+      <a href="#agenda">Agenda</a>
+      <a href="#sucursales">Sucursales</a>
+      <a href="#promesa">Promesa</a>
+    </nav>
+    <a class="btn btn-primary" href="https://bookings.gettimely.com/kikinailbar/book" target="_blank">Agenda online</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow">Nail bar boutique<span class="divider-line"></span>10 años en CDMX</span>
+        <h1>Tu ritual semanal,<br>hecho <em>arte</em>.</h1>
+        <p class="sub">Manicure, pedicure, lash lift y brow lamination en cuatro estudios boutique de la Ciudad de México. Una década perfeccionando el detalle — para que tus manos siempre cuenten la historia que tú quieras.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-gold" href="https://bookings.gettimely.com/kikinailbar/book" target="_blank">Agendar cita</a>
+          <a class="btn btn-ghost" href="#servicios">Ver servicios</a>
+        </div>
+        <div class="hero-meta">
+          <div><div class="meta-num">10</div><div class="meta-lbl">Años en CDMX</div></div>
+          <div><div class="meta-num">4</div><div class="meta-lbl">Sucursales boutique</div></div>
+          <div><div class="meta-num">19K</div><div class="meta-lbl">Comunidad en redes</div></div>
+          <div><div class="meta-num">7/7</div><div class="meta-lbl">Lun – Dom · 9 a 20h</div></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hv-monogram"><div class="mono">k</div></div>
+        <div class="hero-visual-content">
+          <div class="hv-top">
+            <div class="hv-badge">Nail Bar &middot; CDMX</div>
+          </div>
+          <div class="hv-bottom">
+            <h3>Donde tu manicure es un <em>momento</em>, no un trámite.</h3>
+            <p>Cuatro estudios pensados para que vivas el ritual completo — café, conversación y unas uñas impecables al final.</p>
+            <div class="hv-line"><span class="dot"></span> Roma · Polanco · Condesa · Reforma</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="manifesto">
+  <div class="container-narrow">
+    <span class="eyebrow">Filosofía</span>
+    <h2>El detalle de tus uñas dice más de ti que la <em>ropa</em> que traes puesta.</h2>
+    <p class="lead">Por eso llevamos 10 años haciendo del manicure un ritual cuidadoso, no un trámite express. Productos de alta gama, técnicas que evolucionan con el oficio, y manos expertas que te conocen.</p>
+    <div class="signature">Kiki</div>
+  </div>
+</section>
+
+<section class="section servicios" id="servicios">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Servicios</span>
+      <h2>Cuatro maneras de <em>cuidarte</em>.</h2>
+      <p>Combina servicios en una sola visita y aprovecha tu día completo. Te recibimos con café y diseñamos contigo el plan ideal.</p>
+    </div>
+    <div class="serv-grid">
+
+      <div class="serv-card">
+        <div class="icon">m</div>
+        <span class="tag">Manicure</span>
+        <h3>Manicure clásico &amp; gel</h3>
+        <p>Manicure spa con exfoliación, esmaltado tradicional o en gel, extensiones y nail art a la medida.</p>
+        <a href="https://bookings.gettimely.com/kikinailbar/book" target="_blank" class="arrow">Reservar →</a>
+      </div>
+
+      <div class="serv-card">
+        <div class="icon">p</div>
+        <span class="tag">Pedicure</span>
+        <h3>Pedicure spa</h3>
+        <p>Tratamiento spa completo con exfoliación, mascarilla y masaje. Esterilización total entre clientes.</p>
+        <a href="https://bookings.gettimely.com/kikinailbar/book" target="_blank" class="arrow">Reservar →</a>
+      </div>
+
+      <div class="serv-card">
+        <div class="icon">l</div>
+        <span class="tag">Pestañas</span>
+        <h3>Lash lift</h3>
+        <p>Elevación natural de pestañas que dura 6-8 semanas. Tinte opcional para una mirada más definida.</p>
+        <a href="https://bookings.gettimely.com/kikinailbar/book" target="_blank" class="arrow">Reservar →</a>
+      </div>
+
+      <div class="serv-card">
+        <div class="icon">b</div>
+        <span class="tag">Cejas</span>
+        <h3>Brow lamination</h3>
+        <p>Laminado y diseño de cejas para un acabado peinado y simétrico que dura varias semanas.</p>
+        <a href="https://bookings.gettimely.com/kikinailbar/book" target="_blank" class="arrow">Reservar →</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="booking" id="agenda">
+  <div class="container">
+    <div class="booking-grid">
+      <div class="booking-content">
+        <span class="eyebrow">Agenda online · 24/7</span>
+        <h2>Reserva en menos de <em>un minuto</em>.</h2>
+        <p>Elige tu sucursal, tu servicio y tu horario favorito desde el sistema de citas en línea. Confirmación inmediata y recordatorio automático por mail. Sin llamadas, sin esperas.</p>
+        <div class="booking-features">
+          <span>Confirmación inmediata</span>
+          <span>Cambios sin costo hasta 24h antes</span>
+          <span>Recordatorio automático</span>
+          <span>Historial de visitas</span>
+        </div>
+        <div class="booking-ctas">
+          <a class="btn btn-primary" href="https://bookings.gettimely.com/kikinailbar/book" target="_blank">Abrir agenda online</a>
+          <a class="btn btn-wa" href="https://wa.me/525552076698?text=Hola%20Kiki%2C%20me%20gustar%C3%ADa%20agendar">WhatsApp</a>
+        </div>
+      </div>
+      <div class="booking-visual">
+        <div class="bv-label">Tiempo promedio de reserva</div>
+        <div class="bv-time">45<span style="font-size:.35em;color:rgba(249,240,231,.6)">seg</span></div>
+        <div class="bv-text">"Desde que abriste hasta tu cita confirmada — sin marcar, sin esperar."</div>
+        <div class="bv-line"><span>Sistema Timely · 24/7</span><span>● En vivo</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section sucursales" id="sucursales">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Sucursales</span>
+      <h2>Cuatro estudios, <em>cerca de ti</em>.</h2>
+      <p>Mismo equipo, mismos estándares — en cada esquina de la ciudad donde te muevas.</p>
+    </div>
+    <div class="suc-grid">
+
+      <div class="suc-card">
+        <div class="suc-head">
+          <div class="suc-num">i</div>
+          <span class="pin">Roma Norte</span>
+        </div>
+        <h3>Kiki Roma</h3>
+        <span class="label">Sucursal Álvaro Obregón</span>
+        <p class="addr">
+          Av. Álvaro Obregón 189<br>
+          Col. Roma Norte, Cuauhtémoc<br>
+          06700 · Ciudad de México
+        </p>
+        <div class="actions">
+          <a class="primary" href="https://bookings.gettimely.com/kikinailbar/book" target="_blank">Agendar Roma</a>
+          <a class="secondary" href="https://maps.google.com/?q=Kiki+Nail+Bar+Av+Alvaro+Obregon+189+Roma+Norte" target="_blank">Cómo llegar</a>
+        </div>
+      </div>
+
+      <div class="suc-card">
+        <div class="suc-head">
+          <div class="suc-num">ii</div>
+          <span class="pin">Polanco</span>
+        </div>
+        <h3>Kiki Polanco</h3>
+        <span class="label">Sucursal original · desde 2016</span>
+        <p class="addr">
+          Calle Arquímedes 145, esquina Hesiodo<br>
+          Polanco V Secc, Miguel Hidalgo<br>
+          11560 · Ciudad de México
+        </p>
+        <div class="actions">
+          <a class="primary" href="https://bookings.gettimely.com/kikinailbar/book" target="_blank">Agendar Polanco</a>
+          <a class="secondary" href="https://maps.google.com/?q=Kiki+Nail+Bar+Polanco+Arquimedes+145" target="_blank">Cómo llegar</a>
+        </div>
+      </div>
+
+      <div class="suc-card">
+        <div class="suc-head">
+          <div class="suc-num">iii</div>
+          <span class="pin">Condesa</span>
+        </div>
+        <h3>Kiki Condesa</h3>
+        <span class="label">Sucursal Condesa</span>
+        <p class="addr">
+          Un oasis de bienestar en Condesa<br>
+          Cerca de Mora Mora y Mukta Yoga<br>
+          Ciudad de México
+        </p>
+        <div class="actions">
+          <a class="primary" href="https://bookings.gettimely.com/kikinailbar/book" target="_blank">Agendar Condesa</a>
+          <a class="secondary" href="https://www.instagram.com/kikinailbar" target="_blank">Ver Instagram</a>
+        </div>
+      </div>
+
+      <div class="suc-card">
+        <div class="suc-head">
+          <div class="suc-num">iv</div>
+          <span class="pin">Reforma</span>
+        </div>
+        <h3>Kiki Reforma</h3>
+        <span class="label">Sucursal Ángel de la Independencia</span>
+        <p class="addr">
+          A una cuadra de Paseo de la Reforma<br>
+          Dos cuadras del Ángel de la Independencia<br>
+          Ciudad de México
+        </p>
+        <div class="actions">
+          <a class="primary" href="https://bookings.gettimely.com/kikinailbar/book" target="_blank">Agendar Reforma</a>
+          <a class="secondary" href="https://www.instagram.com/kikinailbar" target="_blank">Ver Instagram</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="promesa">
+  <div class="container">
+    <span class="eyebrow">Nuestra promesa</span>
+    <h2>Diez años no se sostienen por <em>casualidad</em>.</h2>
+    <div class="promesa-grid">
+      <div class="pro-item">
+        <div class="num">i</div>
+        <h5>Higiene impecable</h5>
+        <p>Esterilización profesional entre cada cliente. Limas nuevas cuando aplica. Toda la operación visible — sin sorpresas, sin atajos.</p>
+      </div>
+      <div class="pro-item">
+        <div class="num">ii</div>
+        <h5>Productos premium</h5>
+        <p>Esmaltes y geles de alta gama con respaldo internacional. Solo trabajamos con marcas cuya duración y acabado podemos respaldar.</p>
+      </div>
+      <div class="pro-item">
+        <div class="num">iii</div>
+        <h5>Manos expertas</h5>
+        <p>Equipo capacitado constantemente en nuevas técnicas. Te atiende la misma nail artist sesión tras sesión, si tú quieres.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="agenda">
+  <div class="container">
+    <span class="eyebrow">Tu cita</span>
+    <h2>Empieza tu <em>ritual Kiki</em> hoy.</h2>
+    <p>Agenda en línea en cualquier sucursal. Confirmación inmediata, recordatorio automático, cancelación gratuita hasta 24 horas antes.</p>
+    <div class="agenda-ctas">
+      <a class="btn btn-primary" href="https://bookings.gettimely.com/kikinailbar/book" target="_blank">Reservar online</a>
+      <a class="btn btn-wa" href="https://wa.me/525552076698?text=Hola%20Kiki%2C%20me%20gustar%C3%ADa%20agendar">WhatsApp</a>
+      <a class="btn btn-ghost" href="https://instagram.com/kikinailbar" target="_blank">Instagram</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo">
+          <span class="script">Kiki</span>
+          <small>NAIL BAR · CDMX</small>
+        </div>
+        <p style="font-size:14px;line-height:1.7;max-width:340px;color:rgba(249,240,231,.55)">Tu ritual semanal en cuatro estudios boutique de la Ciudad de México. Manicure, pedicure, lash lift y brows. Una década perfeccionando el detalle.</p>
+      </div>
+      <div>
+        <h5>Servicios</h5>
+        <ul>
+          <li><a href="#servicios">Manicure</a></li>
+          <li><a href="#servicios">Pedicure</a></li>
+          <li><a href="#servicios">Lash lift</a></li>
+          <li><a href="#servicios">Brow lamination</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Sucursales</h5>
+        <ul>
+          <li><a href="#sucursales">Roma</a></li>
+          <li><a href="#sucursales">Polanco</a></li>
+          <li><a href="#sucursales">Condesa</a></li>
+          <li><a href="#sucursales">Reforma</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Contacto</h5>
+        <ul>
+          <li><a href="https://bookings.gettimely.com/kikinailbar/book" target="_blank">Agenda online</a></li>
+          <li><a href="https://wa.me/525552076698">WhatsApp</a></li>
+          <li><a href="https://instagram.com/kikinailbar" target="_blank">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <div style="font-family:'Italianno',cursive;font-size:36px;letter-spacing:.02em;color:var(--cream);line-height:1">Kiki · © 2026</div>
+      <div class="foot-bot-right">Roma · Polanco · Condesa · Reforma</div>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/525552076698?text=Hola%20Kiki%20Nail%20Bar" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-1.7-.9-2.9-1.6-4-3.5-.3-.5.3-.5.8-1.6.1-.2 0-.4 0-.5 0-.1-.6-1.6-.9-2.2-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4 0 1.4 1 2.8 1.2 3 .1.2 2 3 4.8 4.2 1.8.7 2.5.8 3.4.7.5-.1 1.7-.7 1.9-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.5-.2zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.2-1.3c1.4.8 3.1 1.2 4.8 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg>
+</a>
+
+</body>
+</html>
